@@ -4,7 +4,7 @@ use App\Http\Controllers\BelajarController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('belajar'); // tampilkan belajar.blade.php
+    return view('belajar');
 });
 
 Route::view('/belajar1', 'belajar');

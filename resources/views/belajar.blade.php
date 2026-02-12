@@ -7,6 +7,6 @@
     <title>Document</title>
 </head>
 <body>
-    <a href="/belajar2"><button>KLIK SAYA</button></a>
+    <a href="/belajar2"><button>PENCET SAYAS</button></a>
 </body>
 </html>
